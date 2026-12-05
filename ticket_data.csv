@@ -1,0 +1,22 @@
+feature,technology,band_group,customer,ticket_count
+Emergency Call (eCall/911),5G NR,Sub-6 FDD (n71/n28),Verizon / AT&T,14
+NB-IoT PSM / eDRX,NB-IoT,Low-Band (B8/B20),SmartMeter Corp,12
+NTN (Non-Terrestrial),5G NR,Sub-6 FDD (n71/n28),GlobalSat Tier-1,9
+VoLTE / VoNR,5G NR,Sub-6 FDD (n71/n28),T-Mobile US,8
+Handover (Intra/Inter-RAT),5G NR,mmWave (n258/n260),Docomo / KDDI,7
+SMS over IMS,NB-IoT,Low-Band (B8/B20),FleetTrack IoT,5
+Network Slicing,5G NR,Sub-6 FDD (n71/n28),Enterprise Private 5G,4
+DRX / Power Saving,NB-IoT,Low-Band (B8/B20),AgriSense,3
+VoLTE / VoNR,5G NR,mmWave (n258/n260),Internal Lab,1
+NTN (Non-Terrestrial),LTE,FDD (B1/B3/B7/B20),RuralNet,2
+SMS over IMS,5G NR,mmWave (n258/n260),Internal Lab,0
+Network Slicing,5G NR,mmWave (n258/n260),Stadium Demo,2
+DRX / Power Saving,5G NR,mmWave (n258/n260),TelcoX,3
+Emergency Call (eCall/911),5G NR,mmWave (n258/n260),CityNet,1
+SMS over IMS,5G NR,Sub-6 FDD (n71/n28),TelcoY,2
+Emergency Call (eCall/911),5G NR,Sub-6 TDD (n78/n77/n41),EuroTel,3
+SMS over IMS,LTE,TDD (B38/B40/B41),Airtel / Jio,2
+Emergency Call (eCall/911),LTE,TDD (B38/B40/B41),Airtel / Jio,2
+Paging & Idle Mode,5G NR,mmWave (n258/n260),Verizon,2
+NTN (Non-Terrestrial),5G NR,Sub-6 TDD (n78/n77/n41),SatLink,1
+NTN (Non-Terrestrial),NB-IoT,Low-Band (B8/B20),MaritimeIoT,2

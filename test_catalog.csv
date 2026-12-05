@@ -1,0 +1,177 @@
+test_case,feature,technology,band_group,last_run_date
+NR_FDD_Attach_101,Attach / Registration,5G NR,Sub-6 FDD (n71/n28),2026-11-18
+NR_FDD_Attach_102,Attach / Registration,5G NR,Sub-6 FDD (n71/n28),2026-10-24
+NR_FDD_Attach_103,Attach / Registration,5G NR,Sub-6 FDD (n71/n28),2026-09-30
+NR_FDD_Attach_104,Attach / Registration,5G NR,Sub-6 FDD (n71/n28),2026-09-29
+NR_TDD_Attach_105,Attach / Registration,5G NR,Sub-6 TDD (n78/n77/n41),2026-09-12
+NR_TDD_Attach_106,Attach / Registration,5G NR,Sub-6 TDD (n78/n77/n41),2026-11-20
+NR_TDD_Attach_107,Attach / Registration,5G NR,Sub-6 TDD (n78/n77/n41),2026-11-05
+NR_TDD_Attach_108,Attach / Registration,5G NR,Sub-6 TDD (n78/n77/n41),2026-09-18
+NR_TDD_Attach_109,Attach / Registration,5G NR,Sub-6 TDD (n78/n77/n41),2026-09-15
+NR_TDD_Attach_110,Attach / Registration,5G NR,Sub-6 TDD (n78/n77/n41),2026-09-23
+NR_mmW_Attach_111,Attach / Registration,5G NR,mmWave (n258/n260),2026-10-11
+NR_mmW_Attach_112,Attach / Registration,5G NR,mmWave (n258/n260),2026-09-21
+NR_mmW_Attach_113,Attach / Registration,5G NR,mmWave (n258/n260),2026-09-24
+LTE_FDD_Attach_114,Attach / Registration,LTE,FDD (B1/B3/B7/B20),2026-10-02
+LTE_FDD_Attach_115,Attach / Registration,LTE,FDD (B1/B3/B7/B20),2026-09-19
+LTE_FDD_Attach_116,Attach / Registration,LTE,FDD (B1/B3/B7/B20),2026-10-08
+LTE_FDD_Attach_117,Attach / Registration,LTE,FDD (B1/B3/B7/B20),2026-11-03
+LTE_FDD_Attach_118,Attach / Registration,LTE,FDD (B1/B3/B7/B20),2026-12-03
+LTE_FDD_Attach_STALE_119,Attach / Registration,LTE,FDD (B1/B3/B7/B20),2026-06-04
+LTE_FDD_Attach_STALE_120,Attach / Registration,LTE,FDD (B1/B3/B7/B20),2026-08-11
+LTE_TDD_Attach_121,Attach / Registration,LTE,TDD (B38/B40/B41),2026-11-19
+LTE_TDD_Attach_122,Attach / Registration,LTE,TDD (B38/B40/B41),2026-10-28
+LTE_TDD_Attach_123,Attach / Registration,LTE,TDD (B38/B40/B41),2026-11-21
+LTE_TDD_Attach_124,Attach / Registration,LTE,TDD (B38/B40/B41),2026-10-07
+NBIoT_LB_Attach_125,Attach / Registration,NB-IoT,Low-Band (B8/B20),2026-12-02
+NBIoT_LB_Attach_126,Attach / Registration,NB-IoT,Low-Band (B8/B20),2026-10-02
+NBIoT_LB_Attach_127,Attach / Registration,NB-IoT,Low-Band (B8/B20),2026-10-24
+NBIoT_LB_Attach_128,Attach / Registration,NB-IoT,Low-Band (B8/B20),2026-11-07
+NR_FDD_Handover_129,Handover (Intra/Inter-RAT),5G NR,Sub-6 FDD (n71/n28),2026-10-14
+NR_FDD_Handover_130,Handover (Intra/Inter-RAT),5G NR,Sub-6 FDD (n71/n28),2026-11-01
+NR_FDD_Handover_131,Handover (Intra/Inter-RAT),5G NR,Sub-6 FDD (n71/n28),2026-10-20
+NR_TDD_Handover_132,Handover (Intra/Inter-RAT),5G NR,Sub-6 TDD (n78/n77/n41),2026-10-19
+NR_TDD_Handover_133,Handover (Intra/Inter-RAT),5G NR,Sub-6 TDD (n78/n77/n41),2026-10-16
+NR_TDD_Handover_134,Handover (Intra/Inter-RAT),5G NR,Sub-6 TDD (n78/n77/n41),2026-09-29
+NR_TDD_Handover_135,Handover (Intra/Inter-RAT),5G NR,Sub-6 TDD (n78/n77/n41),2026-09-13
+NR_TDD_Handover_136,Handover (Intra/Inter-RAT),5G NR,Sub-6 TDD (n78/n77/n41),2026-11-24
+NR_TDD_Handover_STALE_137,Handover (Intra/Inter-RAT),5G NR,Sub-6 TDD (n78/n77/n41),2026-05-21
+NR_TDD_Handover_STALE_138,Handover (Intra/Inter-RAT),5G NR,Sub-6 TDD (n78/n77/n41),2026-07-09
+NR_mmW_Handover_139,Handover (Intra/Inter-RAT),5G NR,mmWave (n258/n260),2026-11-22
+LTE_FDD_Handover_140,Handover (Intra/Inter-RAT),LTE,FDD (B1/B3/B7/B20),2026-09-23
+LTE_FDD_Handover_141,Handover (Intra/Inter-RAT),LTE,FDD (B1/B3/B7/B20),2026-09-26
+LTE_FDD_Handover_142,Handover (Intra/Inter-RAT),LTE,FDD (B1/B3/B7/B20),2026-10-27
+LTE_FDD_Handover_143,Handover (Intra/Inter-RAT),LTE,FDD (B1/B3/B7/B20),2026-10-28
+LTE_FDD_Handover_144,Handover (Intra/Inter-RAT),LTE,FDD (B1/B3/B7/B20),2026-10-06
+LTE_TDD_Handover_145,Handover (Intra/Inter-RAT),LTE,TDD (B38/B40/B41),2026-11-15
+LTE_TDD_Handover_146,Handover (Intra/Inter-RAT),LTE,TDD (B38/B40/B41),2026-09-12
+LTE_TDD_Handover_147,Handover (Intra/Inter-RAT),LTE,TDD (B38/B40/B41),2026-09-21
+NR_FDD_VoLTE_148,VoLTE / VoNR,5G NR,Sub-6 FDD (n71/n28),2026-10-25
+NR_FDD_VoLTE_149,VoLTE / VoNR,5G NR,Sub-6 FDD (n71/n28),2026-11-30
+NR_TDD_VoLTE_150,VoLTE / VoNR,5G NR,Sub-6 TDD (n78/n77/n41),2026-10-17
+NR_TDD_VoLTE_151,VoLTE / VoNR,5G NR,Sub-6 TDD (n78/n77/n41),2026-10-18
+NR_TDD_VoLTE_152,VoLTE / VoNR,5G NR,Sub-6 TDD (n78/n77/n41),2026-10-05
+NR_TDD_VoLTE_153,VoLTE / VoNR,5G NR,Sub-6 TDD (n78/n77/n41),2026-10-10
+NR_mmW_VoLTE_STALE_154,VoLTE / VoNR,5G NR,mmWave (n258/n260),2026-08-10
+LTE_FDD_VoLTE_155,VoLTE / VoNR,LTE,FDD (B1/B3/B7/B20),2026-10-13
+LTE_FDD_VoLTE_156,VoLTE / VoNR,LTE,FDD (B1/B3/B7/B20),2026-09-20
+LTE_FDD_VoLTE_157,VoLTE / VoNR,LTE,FDD (B1/B3/B7/B20),2026-09-24
+LTE_FDD_VoLTE_158,VoLTE / VoNR,LTE,FDD (B1/B3/B7/B20),2026-10-01
+LTE_FDD_VoLTE_159,VoLTE / VoNR,LTE,FDD (B1/B3/B7/B20),2026-11-19
+LTE_TDD_VoLTE_160,VoLTE / VoNR,LTE,TDD (B38/B40/B41),2026-10-10
+LTE_TDD_VoLTE_161,VoLTE / VoNR,LTE,TDD (B38/B40/B41),2026-09-30
+LTE_TDD_VoLTE_162,VoLTE / VoNR,LTE,TDD (B38/B40/B41),2026-09-18
+NR_FDD_SMS_163,SMS over IMS,5G NR,Sub-6 FDD (n71/n28),2026-10-02
+NR_FDD_SMS_164,SMS over IMS,5G NR,Sub-6 FDD (n71/n28),2026-10-14
+NR_TDD_SMS_165,SMS over IMS,5G NR,Sub-6 TDD (n78/n77/n41),2026-09-27
+NR_TDD_SMS_166,SMS over IMS,5G NR,Sub-6 TDD (n78/n77/n41),2026-10-31
+NR_TDD_SMS_167,SMS over IMS,5G NR,Sub-6 TDD (n78/n77/n41),2026-10-11
+NR_mmW_SMS_168,SMS over IMS,5G NR,mmWave (n258/n260),2026-09-22
+LTE_FDD_SMS_169,SMS over IMS,LTE,FDD (B1/B3/B7/B20),2026-10-03
+LTE_FDD_SMS_170,SMS over IMS,LTE,FDD (B1/B3/B7/B20),2026-09-29
+LTE_FDD_SMS_171,SMS over IMS,LTE,FDD (B1/B3/B7/B20),2026-09-28
+LTE_FDD_SMS_172,SMS over IMS,LTE,FDD (B1/B3/B7/B20),2026-11-30
+LTE_TDD_SMS_173,SMS over IMS,LTE,TDD (B38/B40/B41),2026-09-21
+LTE_TDD_SMS_174,SMS over IMS,LTE,TDD (B38/B40/B41),2026-11-05
+NR_FDD_Carrier_175,Carrier Aggregation,5G NR,Sub-6 FDD (n71/n28),2026-11-17
+NR_FDD_Carrier_176,Carrier Aggregation,5G NR,Sub-6 FDD (n71/n28),2026-11-27
+NR_FDD_Carrier_177,Carrier Aggregation,5G NR,Sub-6 FDD (n71/n28),2026-09-28
+NR_TDD_Carrier_178,Carrier Aggregation,5G NR,Sub-6 TDD (n78/n77/n41),2026-11-20
+NR_TDD_Carrier_179,Carrier Aggregation,5G NR,Sub-6 TDD (n78/n77/n41),2026-09-15
+NR_TDD_Carrier_180,Carrier Aggregation,5G NR,Sub-6 TDD (n78/n77/n41),2026-10-10
+NR_TDD_Carrier_181,Carrier Aggregation,5G NR,Sub-6 TDD (n78/n77/n41),2026-10-04
+NR_TDD_Carrier_182,Carrier Aggregation,5G NR,Sub-6 TDD (n78/n77/n41),2026-11-15
+NR_mmW_Carrier_183,Carrier Aggregation,5G NR,mmWave (n258/n260),2026-10-03
+NR_mmW_Carrier_184,Carrier Aggregation,5G NR,mmWave (n258/n260),2026-11-04
+NR_mmW_Carrier_185,Carrier Aggregation,5G NR,mmWave (n258/n260),2026-11-18
+NR_mmW_Carrier_186,Carrier Aggregation,5G NR,mmWave (n258/n260),2026-09-14
+LTE_FDD_Carrier_187,Carrier Aggregation,LTE,FDD (B1/B3/B7/B20),2026-10-06
+LTE_FDD_Carrier_188,Carrier Aggregation,LTE,FDD (B1/B3/B7/B20),2026-10-04
+LTE_FDD_Carrier_189,Carrier Aggregation,LTE,FDD (B1/B3/B7/B20),2026-09-25
+LTE_FDD_Carrier_190,Carrier Aggregation,LTE,FDD (B1/B3/B7/B20),2026-11-01
+LTE_FDD_Carrier_191,Carrier Aggregation,LTE,FDD (B1/B3/B7/B20),2026-09-23
+LTE_TDD_Carrier_192,Carrier Aggregation,LTE,TDD (B38/B40/B41),2026-10-13
+LTE_TDD_Carrier_193,Carrier Aggregation,LTE,TDD (B38/B40/B41),2026-10-25
+LTE_TDD_Carrier_194,Carrier Aggregation,LTE,TDD (B38/B40/B41),2026-09-24
+NR_FDD_DRX_195,DRX / Power Saving,5G NR,Sub-6 FDD (n71/n28),2026-09-12
+NR_FDD_DRX_196,DRX / Power Saving,5G NR,Sub-6 FDD (n71/n28),2026-09-30
+NR_FDD_DRX_197,DRX / Power Saving,5G NR,Sub-6 FDD (n71/n28),2026-10-03
+NR_TDD_DRX_198,DRX / Power Saving,5G NR,Sub-6 TDD (n78/n77/n41),2026-10-13
+NR_TDD_DRX_199,DRX / Power Saving,5G NR,Sub-6 TDD (n78/n77/n41),2026-10-09
+NR_TDD_DRX_200,DRX / Power Saving,5G NR,Sub-6 TDD (n78/n77/n41),2026-11-08
+NR_TDD_DRX_201,DRX / Power Saving,5G NR,Sub-6 TDD (n78/n77/n41),2026-10-27
+NR_mmW_DRX_202,DRX / Power Saving,5G NR,mmWave (n258/n260),2026-10-30
+NR_mmW_DRX_203,DRX / Power Saving,5G NR,mmWave (n258/n260),2026-12-02
+LTE_FDD_DRX_204,DRX / Power Saving,LTE,FDD (B1/B3/B7/B20),2026-11-29
+LTE_FDD_DRX_205,DRX / Power Saving,LTE,FDD (B1/B3/B7/B20),2026-11-14
+LTE_FDD_DRX_206,DRX / Power Saving,LTE,FDD (B1/B3/B7/B20),2026-09-11
+LTE_FDD_DRX_207,DRX / Power Saving,LTE,FDD (B1/B3/B7/B20),2026-09-18
+LTE_TDD_DRX_208,DRX / Power Saving,LTE,TDD (B38/B40/B41),2026-10-06
+LTE_TDD_DRX_209,DRX / Power Saving,LTE,TDD (B38/B40/B41),2026-09-28
+LTE_TDD_DRX_210,DRX / Power Saving,LTE,TDD (B38/B40/B41),2026-10-02
+NBIoT_LB_DRX_211,DRX / Power Saving,NB-IoT,Low-Band (B8/B20),2026-10-18
+NBIoT_LB_DRX_212,DRX / Power Saving,NB-IoT,Low-Band (B8/B20),2026-11-08
+NR_FDD_NTN_STALE_213,NTN (Non-Terrestrial),5G NR,Sub-6 FDD (n71/n28),2026-07-19
+NR_FDD_NTN_STALE_214,NTN (Non-Terrestrial),5G NR,Sub-6 FDD (n71/n28),2026-05-25
+NR_TDD_NTN_215,NTN (Non-Terrestrial),5G NR,Sub-6 TDD (n78/n77/n41),2026-10-02
+NBIoT_LB_NTN_216,NTN (Non-Terrestrial),NB-IoT,Low-Band (B8/B20),2026-10-05
+NBIoT_LB_NB-IoT_STALE_217,NB-IoT PSM / eDRX,NB-IoT,Low-Band (B8/B20),2026-06-17
+NBIoT_LB_NB-IoT_STALE_218,NB-IoT PSM / eDRX,NB-IoT,Low-Band (B8/B20),2026-05-15
+NBIoT_LB_NB-IoT_STALE_219,NB-IoT PSM / eDRX,NB-IoT,Low-Band (B8/B20),2026-05-08
+NR_FDD_Network_220,Network Slicing,5G NR,Sub-6 FDD (n71/n28),2026-10-01
+NR_TDD_Network_221,Network Slicing,5G NR,Sub-6 TDD (n78/n77/n41),2026-10-09
+NR_TDD_Network_222,Network Slicing,5G NR,Sub-6 TDD (n78/n77/n41),2026-09-23
+NR_TDD_Network_223,Network Slicing,5G NR,Sub-6 TDD (n78/n77/n41),2026-09-10
+NR_FDD_Emergency_STALE_224,Emergency Call (eCall/911),5G NR,Sub-6 FDD (n71/n28),2026-08-17
+NR_TDD_Emergency_225,Emergency Call (eCall/911),5G NR,Sub-6 TDD (n78/n77/n41),2026-10-27
+NR_TDD_Emergency_226,Emergency Call (eCall/911),5G NR,Sub-6 TDD (n78/n77/n41),2026-10-24
+NR_mmW_Emergency_227,Emergency Call (eCall/911),5G NR,mmWave (n258/n260),2026-10-06
+LTE_FDD_Emergency_228,Emergency Call (eCall/911),LTE,FDD (B1/B3/B7/B20),2026-11-21
+LTE_FDD_Emergency_229,Emergency Call (eCall/911),LTE,FDD (B1/B3/B7/B20),2026-10-08
+LTE_FDD_Emergency_230,Emergency Call (eCall/911),LTE,FDD (B1/B3/B7/B20),2026-09-29
+LTE_FDD_Emergency_231,Emergency Call (eCall/911),LTE,FDD (B1/B3/B7/B20),2026-10-31
+LTE_TDD_Emergency_232,Emergency Call (eCall/911),LTE,TDD (B38/B40/B41),2026-10-07
+LTE_TDD_Emergency_233,Emergency Call (eCall/911),LTE,TDD (B38/B40/B41),2026-11-10
+NR_FDD_Paging_234,Paging & Idle Mode,5G NR,Sub-6 FDD (n71/n28),2026-10-10
+NR_FDD_Paging_235,Paging & Idle Mode,5G NR,Sub-6 FDD (n71/n28),2026-10-03
+NR_FDD_Paging_236,Paging & Idle Mode,5G NR,Sub-6 FDD (n71/n28),2026-11-25
+NR_TDD_Paging_237,Paging & Idle Mode,5G NR,Sub-6 TDD (n78/n77/n41),2026-09-11
+NR_TDD_Paging_238,Paging & Idle Mode,5G NR,Sub-6 TDD (n78/n77/n41),2026-10-30
+NR_TDD_Paging_239,Paging & Idle Mode,5G NR,Sub-6 TDD (n78/n77/n41),2026-10-01
+NR_TDD_Paging_240,Paging & Idle Mode,5G NR,Sub-6 TDD (n78/n77/n41),2026-10-17
+NR_mmW_Paging_241,Paging & Idle Mode,5G NR,mmWave (n258/n260),2026-11-21
+NR_mmW_Paging_242,Paging & Idle Mode,5G NR,mmWave (n258/n260),2026-11-09
+LTE_FDD_Paging_243,Paging & Idle Mode,LTE,FDD (B1/B3/B7/B20),2026-10-12
+LTE_FDD_Paging_244,Paging & Idle Mode,LTE,FDD (B1/B3/B7/B20),2026-11-15
+LTE_FDD_Paging_245,Paging & Idle Mode,LTE,FDD (B1/B3/B7/B20),2026-10-07
+LTE_FDD_Paging_246,Paging & Idle Mode,LTE,FDD (B1/B3/B7/B20),2026-12-02
+LTE_TDD_Paging_247,Paging & Idle Mode,LTE,TDD (B38/B40/B41),2026-11-22
+LTE_TDD_Paging_248,Paging & Idle Mode,LTE,TDD (B38/B40/B41),2026-12-03
+LTE_TDD_Paging_249,Paging & Idle Mode,LTE,TDD (B38/B40/B41),2026-10-07
+NBIoT_LB_Paging_250,Paging & Idle Mode,NB-IoT,Low-Band (B8/B20),2026-09-20
+NBIoT_LB_Paging_251,Paging & Idle Mode,NB-IoT,Low-Band (B8/B20),2026-09-25
+NBIoT_LB_Paging_252,Paging & Idle Mode,NB-IoT,Low-Band (B8/B20),2026-11-23
+NR_FDD_Security_253,Security / Ciphering,5G NR,Sub-6 FDD (n71/n28),2026-09-16
+NR_FDD_Security_254,Security / Ciphering,5G NR,Sub-6 FDD (n71/n28),2026-11-08
+NR_FDD_Security_255,Security / Ciphering,5G NR,Sub-6 FDD (n71/n28),2026-11-02
+NR_FDD_Security_256,Security / Ciphering,5G NR,Sub-6 FDD (n71/n28),2026-11-18
+NR_TDD_Security_257,Security / Ciphering,5G NR,Sub-6 TDD (n78/n77/n41),2026-09-15
+NR_TDD_Security_258,Security / Ciphering,5G NR,Sub-6 TDD (n78/n77/n41),2026-11-28
+NR_TDD_Security_259,Security / Ciphering,5G NR,Sub-6 TDD (n78/n77/n41),2026-09-25
+NR_TDD_Security_260,Security / Ciphering,5G NR,Sub-6 TDD (n78/n77/n41),2026-10-30
+NR_TDD_Security_261,Security / Ciphering,5G NR,Sub-6 TDD (n78/n77/n41),2026-09-13
+NR_mmW_Security_262,Security / Ciphering,5G NR,mmWave (n258/n260),2026-10-19
+NR_mmW_Security_263,Security / Ciphering,5G NR,mmWave (n258/n260),2026-11-14
+NR_mmW_Security_264,Security / Ciphering,5G NR,mmWave (n258/n260),2026-12-03
+LTE_FDD_Security_265,Security / Ciphering,LTE,FDD (B1/B3/B7/B20),2026-10-24
+LTE_FDD_Security_266,Security / Ciphering,LTE,FDD (B1/B3/B7/B20),2026-09-20
+LTE_FDD_Security_267,Security / Ciphering,LTE,FDD (B1/B3/B7/B20),2026-09-21
+LTE_FDD_Security_268,Security / Ciphering,LTE,FDD (B1/B3/B7/B20),2026-10-02
+LTE_TDD_Security_269,Security / Ciphering,LTE,TDD (B38/B40/B41),2026-11-16
+LTE_TDD_Security_270,Security / Ciphering,LTE,TDD (B38/B40/B41),2026-09-25
+LTE_TDD_Security_271,Security / Ciphering,LTE,TDD (B38/B40/B41),2026-11-05
+NBIoT_LB_Security_272,Security / Ciphering,NB-IoT,Low-Band (B8/B20),2026-10-04
+NBIoT_LB_Security_273,Security / Ciphering,NB-IoT,Low-Band (B8/B20),2026-09-19
+NBIoT_LB_Security_274,Security / Ciphering,NB-IoT,Low-Band (B8/B20),2026-11-17
+NR_TDD_MISC_991,Untagged,5G NR,Sub-6 TDD (n78/n77/n41),2026-11-28
+LTE_FDD_MISC_992,Untagged,LTE,FDD (B1/B3/B7/B20),2026-11-25

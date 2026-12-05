@@ -1,0 +1,22 @@
+feature,technology,band_group,usage_score_0_3,risk_score_0_3,sales_support_note
+Emergency Call (eCall/911),5G NR,Sub-6 FDD (n71/n28),3,3,Mandatory FCC/E911 regulatory compliance; 14 live carrier tickets
+NB-IoT PSM / eDRX,NB-IoT,Low-Band (B8/B20),3,3,Used by 80% of smart-meter customers; 3 existing tests are >100d stale
+NTN (Non-Terrestrial),5G NR,Sub-6 FDD (n71/n28),2,3,Key Q1 Tier-1 satellite launch blocker; 9 pre-launch field tickets
+VoLTE / VoNR,5G NR,Sub-6 FDD (n71/n28),3,2,High daily voice traffic on low-band 5G; 8 drop-call tickets
+Handover (Intra/Inter-RAT),5G NR,mmWave (n258/n260),2,3,Dense urban mobility failures; 7 customer handover-drop tickets
+SMS over IMS,NB-IoT,Low-Band (B8/B20),2,2,Fleet trackers rely on SMS fallback; 5 delivery failure tickets
+Network Slicing,5G NR,Sub-6 FDD (n71/n28),2,2,Enterprise SLA contracts starting next quarter; 4 config tickets
+DRX / Power Saving,NB-IoT,Low-Band (B8/B20),2,2,Battery drain complaints from AgriSense; 3 field tickets
+Emergency Call (eCall/911),5G NR,Sub-6 TDD (n78/n77/n41),2,2,Mid-band 5G VoNR eCall fallback; 3 carrier lab tickets
+NTN (Non-Terrestrial),LTE,FDD (B1/B3/B7/B20),1,2,Niche rural satellite pilot; 2 tickets
+DRX / Power Saving,5G NR,mmWave (n258/n260),1,2,Moderate mmWave UE power usage; 3 tickets
+Network Slicing,5G NR,mmWave (n258/n260),1,2,Private venue demo only; 2 tickets
+SMS over IMS,5G NR,Sub-6 FDD (n71/n28),2,1,Low severity fallback; 2 tickets
+SMS over IMS,LTE,TDD (B38/B40/B41),2,1,Mature LTE TDD markets; 2 tickets
+Emergency Call (eCall/911),LTE,TDD (B38/B40/B41),1,2,Mature fallback; 2 tickets
+Paging & Idle Mode,5G NR,mmWave (n258/n260),1,1,Low field impact; 2 tickets
+NTN (Non-Terrestrial),NB-IoT,Low-Band (B8/B20),1,1,Early maritime PoC; 2 tickets
+Emergency Call (eCall/911),5G NR,mmWave (n258/n260),0,2,Rarely used for eCall (falls back to Sub-6); 1 ticket
+VoLTE / VoNR,5G NR,mmWave (n258/n260),0,1,Voice anchored on Sub-6/LTE; 1 lab ticket
+NTN (Non-Terrestrial),5G NR,Sub-6 TDD (n78/n77/n41),1,1,Single PoC trial; 1 ticket
+SMS over IMS,5G NR,mmWave (n258/n260),0,1,No commercial demand on mmWave; 0 customer tickets
